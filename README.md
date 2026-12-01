@@ -1,4 +1,4 @@
-<h1 align="center">함께 일하기 좋은 개발자 jeekpark</h1>
+<h1 align="center">프로덕트의 품질을 올리는 jeekpark</h1>
 <h2 align="center">🎯 무엇이든 해결해드립니다</h1>
 <h3 align="center">Critical thinking, logical thinking, creative thinking.</h3>
 
